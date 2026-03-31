@@ -5,22 +5,6 @@ import numpy as np
 
 
 def create_training_data():
-    """
-    Returns a list of patient records used to train the model.
-
-    Each record has 8 values:
-    [bilirubin, yellow_eyes, yellow_skin, age, dark_urine, fatigue, abdominal_pain, label]
-
-    Feature descriptions:
-      bilirubin       - 0 = normal, 1 = elevated (> 1.2 mg/dL)
-      yellow_eyes     - 0 = no, 1 = yes (scleral icterus)
-      yellow_skin     - 0 = no, 1 = yes (jaundiced appearance)
-      age             - patient age in years
-      dark_urine      - 0 = no, 1 = yes (tea-coloured urine)
-      fatigue         - 0 = no, 1 = yes
-      abdominal_pain  - 0 = no, 1 = yes
-      label           - 0 = no jaundice, 1 = jaundice
-    """
     data = [
         # [bilirubin, yellow_eyes, yellow_skin, age, dark_urine, fatigue, abdominal_pain, label]
         [0, 0, 0, 25, 0, 0, 0, 0],   
