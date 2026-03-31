@@ -29,7 +29,6 @@ def create_training_data():
 
 
 def train_model(data):
-    """Splits data into features (X) and labels (y), then trains a Random Forest."""
     X = [record[:7] for record in data]   # Features: first 7 columns
     y = [record[7]  for record in data]   # Label:    last column
 
@@ -40,7 +39,6 @@ def train_model(data):
 
 
 def get_patient_input():
-    """Prompts the user to enter symptom information and returns it as a list."""
     print("Enter patient details (answer each question with 0 for No or 1 for Yes):\n")
 
     def ask_binary(prompt):
